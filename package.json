@@ -1,0 +1,11 @@
+{
+  "name": "gammon",
+  "private": true,
+  "packageManager": "pnpm@12.26.0",
+  "scripts": {
+    "build": "pnpm --filter web build",
+    "dev:web": "pnpm --filter web dev",
+    "dev:server": "pnpm --filter server dev",
+    "deploy": "pnpm build && pnpm --filter server deploy"
+  }
+}
