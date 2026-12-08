@@ -6,6 +6,8 @@
     "build": "pnpm --filter web build",
     "dev:web": "pnpm --filter web dev",
     "dev:server": "pnpm --filter server dev",
-    "deploy": "pnpm build && pnpm --filter server deploy"
+    "deploy": "pnpm build && pnpm --filter server deploy",
+    "test": "pnpm -r --if-present test",
+    "typecheck": "pnpm -r --if-present typecheck"
   }
 }
