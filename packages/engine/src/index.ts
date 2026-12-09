@@ -4,3 +4,7 @@ export * from "./board";
 export * from "./moves";
 export * from "./turns";
 export * from "./validate";
+export * from "./scoring";
+export * from "./cube";
+export * from "./match";
+export * from "./game";
